@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO & Meta Tags -->
+  <title>Alfred Kiptoo | Software Developer</title>
+  <meta name="description" content="Portfolio of Alfred Kiptoo (Alphie473) - Software Developer showcasing web projects, software workflows, and contact points.">
+  <meta name="keywords" content="Alfred Kiptoo, Software Developer, Full-Stack Developer, Web Development, Portfolio, Kenya Developer, Review Tracker Dashboard, Quickbite">
+  <meta name="author" content="Alfred Kiptoo">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Alfred Kiptoo | Software Developer">
+  <meta property="og:description" content="Passionate Software Development student crafting responsive web applications, backend workflows, and modern digital tools.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/Alphie473">
+
+  <!-- FontAwesome Icons & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-cyan">
+
+  <!-- Background Mesh Glows -->
+  <div class="bg-mesh">
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+  </div>
+  <div class="bg-grid"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">
+        <span class="logo-tag">&lt;</span><span class="developer-name">Alfred Kiptoo</span><span class="logo-tag"> /&gt;</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Journey</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Theme Accent Switcher -->
+        <div class="theme-picker" title="Switch Theme Color">
+          <div class="theme-dot dot-cyan active" data-theme="cyan" title="Electric Cyan"></div>
+          <div class="theme-dot dot-purple" data-theme="purple" title="Electric Violet"></div>
+          <div class="theme-dot dot-green" data-theme="green" title="Matrix Green"></div>
+          <div class="theme-dot dot-gold" data-theme="gold" title="Solar Gold"></div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.875rem;">
+          <i class="fas fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span>Software Development Student | Open for Roles</span>
+        </div>
+
+        <h1 class="hero-title">
+          Crafting <span class="gradient-text">Functional</span> Web & Backend Solutions
+        </h1>
+
+        <p class="hero-subtitle" id="hero-tagline">
+          Passionate Software Development student crafting responsive web applications, backend workflows, and clean digital tools.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> Explore My Projects
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-envelope"></i> Get In Touch
+          </a>
+        </div>
+
+        <div class="hero-stats" id="hero-stats-container">
+          <!-- Dynamically populated from data.js -->
+        </div>
+      </div>
+
+      <!-- Developer Interactive Terminal -->
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-controls">
+            <span class="terminal-dot dot-red"></span>
+            <span class="terminal-dot dot-yellow"></span>
+            <span class="terminal-dot dot-green"></span>
+          </div>
+          <span class="terminal-title">bash — alphie@dev-terminal</span>
+          <i class="fas fa-terminal" style="color: var(--text-dim); font-size: 0.8rem;"></i>
+        </div>
+        <div class="terminal-body" id="terminal-body">
+          <div class="terminal-welcome">
+            <span class="accent-text">⚡ Developer Terminal Emulator v2.4</span><br>
+            Type <span style="color: #fff; font-weight: bold;">'help'</span> to see available commands or try <span style="color: #fff; font-weight: bold;">'skills'</span>, <span style="color: #fff; font-weight: bold;">'projects'</span>, or <span style="color: #fff; font-weight: bold;">'contact'</span>.
+          </div>
+        </div>
+        <div style="padding: 0 1.25rem 1rem 1.25rem;">
+          <div class="terminal-input-wrapper">
+            <span class="prompt-symbol">alphie@dev:~$</span>
+            <input type="text" id="terminal-input" class="terminal-input" placeholder="Type a command (e.g. help)..." autocomplete="off" spellcheck="false">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">About Me</span>
+        <h2 class="section-title">Software Engineering Craft</h2>
+        <p class="section-description">
+          Building a strong software development foundation through practical project creation.
+        </p>
+      </div>
+
+      <div class="glass-card" style="padding: 2.5rem; max-width: 900px; margin: 0 auto;">
+        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--text-main); margin-bottom: 1.5rem;">
+          I am an aspiring <strong class="accent-text">Software Developer</strong> with a focus on building modern, functional web applications. I love transforming ideas into working code—from responsive front-end interfaces to structured backend logic and database workflows.
+        </p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+          <div style="display: flex; gap: 1rem; align-items: flex-start;">
+            <i class="fas fa-check-circle accent-text" style="font-size: 1.25rem; margin-top: 0.2rem;"></i>
+            <div>
+              <h4 style="font-size: 1rem; margin-bottom: 0.25rem;">Web Technologies</h4>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">Proficient in HTML5, CSS3, JavaScript, React, and Node.js fundamentals.</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 1rem; align-items: flex-start;">
+            <i class="fas fa-check-circle accent-text" style="font-size: 1.25rem; margin-top: 0.2rem;"></i>
+            <div>
+              <h4 style="font-size: 1rem; margin-bottom: 0.25rem;">Data & Workflows</h4>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">Experience designing database schemas, CRUD status pipelines, and analytics metrics.</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 1rem; align-items: flex-start;">
+            <i class="fas fa-check-circle accent-text" style="font-size: 1.25rem; margin-top: 0.2rem;"></i>
+            <div>
+              <h4 style="font-size: 1rem; margin-bottom: 0.25rem;">Version Control & Git</h4>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">Managing code repositories and deployment workflows with Git and GitHub.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Technical Proficiency</span>
+        <h2 class="section-title">Skills & Tech Stack</h2>
+        <p class="section-description">Core technical competencies developed through software development projects.</p>
+      </div>
+
+      <div class="skills-grid" id="skills-container">
+        <!-- Dynamically rendered from data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">My Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-description">A showcase of interactive web applications and software systems I've engineered.</p>
+      </div>
+
+      <!-- Project Filter Category Tabs -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="All">All Projects</button>
+        <button class="filter-btn" data-filter="Full-Stack">Full-Stack</button>
+        <button class="filter-btn" data-filter="Frontend">Frontend</button>
+      </div>
+
+      <div class="projects-grid" id="projects-container">
+        <!-- Dynamically rendered from data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Journey Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Background</span>
+        <h2 class="section-title">Development Journey</h2>
+        <p class="section-description">My hands-on software development learning path.</p>
+      </div>
+
+      <div class="timeline" id="experience-timeline">
+        <!-- Dynamically rendered from data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-description">Have an opportunity, a project idea, or just want to chat technology? Drop me a message!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-cards">
+          <div class="glass-card contact-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="contact-detail-title">Direct Email</div>
+              <a href="mailto:kipsangalfred237@gmail.com" class="contact-detail-value" id="contact-email">kipsangalfred237@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <div class="contact-detail-title">Phone / WhatsApp</div>
+              <a href="tel:+254729204645" class="contact-detail-value" id="contact-phone">+254 729 204 645</a>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <div class="contact-detail-title">GitHub Profile</div>
+              <a href="https://github.com/Alphie473" target="_blank" class="contact-detail-value" id="contact-github">github.com/Alphie473</a>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="contact-detail-title">Location</div>
+              <div class="contact-detail-value">Kenya (Available Remote)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="glass-card">
+          <form id="portfolio-contact-form" class="contact-form">
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Send a Message</h3>
+            
+            <div class="form-group">
+              <label for="form-name" class="form-label">Your Name</label>
+              <input type="text" id="form-name" class="form-input" placeholder="e.g. Jane Doe" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-email" class="form-label">Your Email</label>
+              <input type="email" id="form-email" class="form-input" placeholder="jane@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message" class="form-label">Message</label>
+              <textarea id="form-message" class="form-textarea" placeholder="Tell me about your opportunity or project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Details Modal -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+      <div id="modal-body-content"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://github.com/Alphie473" target="_blank" class="footer-social-link"><i class="fab fa-github"></i></a>
+        <a href="mailto:kipsangalfred237@gmail.com" class="footer-social-link"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+254729204645" class="footer-social-link"><i class="fas fa-phone"></i></a>
+      </div>
+      <p>© 2026 Alfred Kiptoo (<span class="accent-text">Alphie473</span>). Engineered with HTML5, CSS3, & JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
